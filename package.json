@@ -1,6 +1,6 @@
 {
   "name": "impro-plugin-hide-popular-posts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Hide posts at or above a configurable like count (default 1000) from your feeds.",
   "scripts": {

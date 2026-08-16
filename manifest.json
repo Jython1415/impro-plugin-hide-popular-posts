@@ -1,7 +1,7 @@
 {
   "id": "hide-popular-posts",
   "name": "Hide Popular Posts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Jython1415",
   "description": "Hide posts at or above a configurable like count (default 1000) from your feeds."
 }
